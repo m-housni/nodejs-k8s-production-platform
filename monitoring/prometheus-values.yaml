@@ -1,0 +1,6 @@
+
+# Example values for installing Prometheus via Helm
+
+server:
+  persistentVolume:
+    enabled: false

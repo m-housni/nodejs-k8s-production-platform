@@ -1,0 +1,4 @@
+
+# Example Grafana Helm values
+
+adminPassword: admin
